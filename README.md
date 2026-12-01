@@ -63,6 +63,9 @@ If you use gaspin, please cite the accompanying publication:
 The software itself can be cited with the DOI [10.5281/zenodo.24721582](https://doi.org/10.5281/zenodo.24721582),
 which covers all versions, as described in [`CITATION.cff`](CITATION.cff).
 
+## Authors
+Perttu Hilla and Rajgowrav Cheenikundil. Rajgowrav Cheenikundil contributed ideas to the algorithm.
+
 ## Use of AI
-gaspin was developed by Perttu Hilla together with Claude (Anthropic), an AI assistant, which contributed to the
-code, the tests and the documentation. All of it was reviewed by the author, who is responsible for its content.
+gaspin was implemented by Perttu Hilla together with Claude (Anthropic), an AI assistant, which contributed to the
+code, the tests and the documentation. All of it was reviewed by Perttu Hilla, who is responsible for its content.

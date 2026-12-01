@@ -3,6 +3,7 @@ name = "gaspin"
 version = "0.1.0"
 authors = [
     {name = "Perttu Hilla"},
+    {name = "Rajgowrav Cheenikundil"},
 ]
 description = "Collision events, bound clusters and ensemble-averaged pair properties from molecular dynamics of atomic gases."
 readme = "README.md"
