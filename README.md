@@ -64,7 +64,8 @@ The software itself can be cited with the DOI [10.5281/zenodo.24721582](https://
 which covers all versions, as described in [`CITATION.cff`](CITATION.cff).
 
 ## Authors
-Perttu Hilla and Rajgowrav Cheenikundil. Rajgowrav Cheenikundil contributed ideas to the algorithm.
+Perttu Hilla and Rajgowrav Cheenikundil. 
+<!-- Rajgowrav Cheenikundil contributed ideas to the algorithm. -->
 
 ## Use of AI
 gaspin was implemented by Perttu Hilla together with Claude (Anthropic), an AI assistant, which contributed to the
