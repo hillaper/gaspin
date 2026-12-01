@@ -1,5 +1,7 @@
 # gaspin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24721582.svg)](https://doi.org/10.5281/zenodo.24721582)
+
 gaspin is a Python package for the analysis of molecular dynamics simulations of atomic gases. It finds and
 classifies the collisions between the atoms, from fleeting two-body encounters to bound van der Waals complexes,
 and turns them into collision statistics and ensemble averages of distance-dependent properties, such as NMR
@@ -58,7 +60,8 @@ If you use gaspin, please cite the accompanying publication:
 
 > [Citation of the publication, to be added once it is published.]
 
-The software itself can be cited as described in [`CITATION.cff`](CITATION.cff).
+The software itself can be cited with the DOI [10.5281/zenodo.24721582](https://doi.org/10.5281/zenodo.24721582),
+which covers all versions, as described in [`CITATION.cff`](CITATION.cff).
 
 ## Use of AI
 gaspin was developed by Perttu Hilla together with Claude (Anthropic), an AI assistant, which contributed to the
