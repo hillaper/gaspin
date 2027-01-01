@@ -45,8 +45,8 @@ def hill_bound_clusters(positions: np.ndarray,
     where mu_kC is the reduced mass of k and C, v_C the centre-of-mass velocity of C, and the sum runs over the
     members within the cutoff. The most strongly bound atom is added first, and the growth is repeated until no
     further atom is bound. This criterion counts a third atom bound to a dimer as a whole, even when its pair
-    energy with one of the two atoms is momentarily positive. For a pair, both criteria coincide. Distances
-    follow the minimum-image convention of the periodic box.
+    energies with both atoms are momentarily positive, in which case the 'pair' criterion leaves it out. For a pair,
+    both criteria coincide. Distances follow the minimum-image convention of the periodic box.
 
     Usage: ``clusters = hill_bound_clusters(positions, velocities, masses, box, 9.0, V, factor, min_size=3)``
 
